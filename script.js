@@ -141,6 +141,9 @@ function emojiUpdate(event) {
         case '9':
             eFont = 'oneui';
             break;
+        case '10':
+            eFont = 'android';
+            break;
     }
     document.getElementById('premoji').setAttribute('src', 'https://cdn.jsdelivr.net/gh/realityripple/emoji/' + eFont + '/1fae7.png');
 }
