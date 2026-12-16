@@ -794,6 +794,9 @@ Chat = {
             case 10:
                 eFont = 'android';
                 break;
+            case 11:
+                eFont = 'xero';
+                break;
         }
         message = remoji.parse(message, {font: eFont});
         $message.innerHTML = message;
