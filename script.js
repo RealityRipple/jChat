@@ -147,6 +147,9 @@ function emojiUpdate(event) {
         case '11':
             eFont = 'xero';
             break;
+        case '12':
+            eFont = 'mona';
+            break;
     }
     document.getElementById('premoji').setAttribute('src', 'https://cdn.jsdelivr.net/gh/realityripple/emoji/' + eFont + '/1fae7.png');
 }
